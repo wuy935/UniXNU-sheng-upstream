@@ -1,0 +1,7 @@
+name: ping-runner
+on: workflow_dispatch
+jobs:
+  ping:
+    runs-on: macos-26
+    steps:
+      - run: sw_vers && xcodebuild -version
